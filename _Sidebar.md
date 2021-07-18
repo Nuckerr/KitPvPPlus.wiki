@@ -1,0 +1,6 @@
+* [Home](https://wiki.nucker.me)
+* [Commands](https://wiki.nucker.me/commands/)
+* [Configs](https://wiki.nucker.me/configs/)
+* [Plugin API](https://wiki.nucker.me/plugin-api/)
+* [Worldguard](https://wiki.nucker.me/worldguard/)
+* [Javadocs](https://jdocs.nucker.me)
